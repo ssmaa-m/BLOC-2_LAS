@@ -1,0 +1,7 @@
+#ifndef SOCKET_CONFIG_H
+#define SOCKET_CONFIG_H
+
+#define DEFAULT_PORT 8083
+#define DEFAULT_HOST "127.0.0.1"
+
+#endif // SOCKET_CONFIG_H

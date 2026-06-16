@@ -1,0 +1,8 @@
+#ifndef _CONFIGURATION_H_
+#define _CONFIGURATION_H_
+
+// DECLARATIOND DES CONSTANTES
+#define SERVER_PORT 7894
+#define SERVER_IP   "127.0.0.1"
+
+#endif
